@@ -10,14 +10,16 @@
   const description = document.querySelector('meta[name="description"]');
 
   let profile;
-  let language = 'zh';
+  let language = 'en';
   let opener = null;
   const expandedLists = new Set();
   const requestedLanguage = new URLSearchParams(location.search).get('lang');
   try {
-    if (localStorage.getItem('scholar-language') === 'en') language = 'en';
+    if (localStorage.getItem('scholar-language') === 'zh') language = 'zh';
   } catch { /* Storage may be disabled for local documents. */ }
   if (requestedLanguage === 'en' || requestedLanguage === 'zh') language = requestedLanguage;
+  document.documentElement.lang = language === 'zh' ? 'zh-CN' : 'en';
+  if (status && language === 'zh') status.textContent = '正在读取资料…';
 
   function showLoadError() {
     if (!status) return;

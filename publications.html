@@ -1,11 +1,10 @@
 <!doctype html>
-<!-- Generated from index.html by scripts/build.cjs. -->
-<html lang="zh-CN">
+<html lang="en">
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#1b1b3a">
-  <meta name="description" content="学术主页">
+  <meta name="description" content="Academic homepage">
   <title>Publications</title>
   <link rel="icon" href="./assets/favicon.svg" type="image/svg+xml">
   <link rel="stylesheet" href="./assets/fonts/reference.css">
@@ -15,18 +14,19 @@
   <noscript><style>#load-status { display: none; }</style></noscript>
 </head>
 <body data-page="publications">
-  <p id="load-status" role="status">正在读取资料…</p>
+  <p id="load-status" role="status">Loading profile…</p>
   <noscript>
     <main class="plain-profile">
-      <nav aria-label="网站导航" lang="en">
+      <nav aria-label="Site navigation">
         <a href="./index.html">Home</a> ·
         <a href="./publications.html">Publications</a> ·
         <a href="./blog.html">Blog</a>
       </nav>
       <section class="text-edition">
         <h1 lang="en">Publications</h1>
-        <a href="./content/generated/publications.txt">打开全部论文文字版</a>
-        <iframe src="./content/generated/publications.txt" title="全部论文文字版"></iframe>
+        <a href="./content/generated/publications.en.txt">Plain-text publications</a> ·
+        <a href="./content/generated/publications.txt" lang="zh-CN">中文文字版</a>
+        <iframe src="./content/generated/publications.en.txt" title="Plain-text publications"></iframe>
       </section>
     </main>
   </noscript>
@@ -34,7 +34,7 @@
   <dialog id="detail-dialog" aria-labelledby="dialog-heading">
     <div class="dialog-head">
       <h2 id="dialog-heading"></h2>
-      <button class="close" id="close-dialog" type="button" aria-label="关闭">×</button>
+      <button class="close" id="close-dialog" type="button" aria-label="Close">×</button>
     </div>
     <div id="dialog-content"></div>
   </dialog>

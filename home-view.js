@@ -169,6 +169,10 @@ const HomeView = (() => {
     });
   }
 
+  function honorItems(profile, lang) {
+    return honorLines(profile.honors, lang).map(line => `<li>${escape(line)}</li>`).join('');
+  }
+
   function profilePortrait(photo, name, lang) {
     const image = typeof photo === 'string' ? { src: photo } : photo;
     if (!image?.src) return '<div class="portrait-frame" aria-hidden="true"></div>';
@@ -205,7 +209,7 @@ const HomeView = (() => {
       if (item?.url && label) contacts.push(contactLink(item.icon, label, item.url));
     }
 
-    const honors = honorLines(profile.honors, lang).map(line => `<li>${escape(line)}</li>`).join('');
+    const honors = honorItems(profile, lang);
     const entries = [
       section('about', 'about-heading', t('个人简介', 'About me'), bio && `<div id="bio">${bio}</div>`, 'chat'),
       section('news', 'news-heading', t('新闻', 'News'), newsList(homepageNews(profile), lang), 'news'),
@@ -310,11 +314,13 @@ const HomeView = (() => {
       const venue = [p.venue, p.year].filter(Boolean).map(escape).join(' ');
       return '<li>' + [authorNames((p.authors || []).filter(Boolean), profile), escape(p.title), venue].filter(Boolean).join('. ') + '.</li>';
     }).join('');
+    const honors = honorItems(profile, lang);
     const html = [
       header && '<p>' + header + '</p>',
       about && '<p>' + escape(about) + '</p>',
       topics && '<h3>' + t('研究方向', 'Research interests') + '</h3>' + topics,
       studies && '<h3>' + t('教育经历', 'Education') + '</h3>' + studies,
+      honors && '<h3>' + t('荣誉与奖项', 'Honors &amp; Awards') + '</h3><ul class="honors-list">' + honors + '</ul>',
       papers && '<h3>' + t('论文', 'Publications') + '</h3><ol>' + papers + '</ol>',
       '<button type="button" class="button" data-action="print">' + t('打印 / 保存 PDF', 'Print / Save PDF') + '</button>'
     ].filter(Boolean).join('');
