@@ -1,0 +1,62 @@
+黄富兴
+
+博士研究生
+东南大学集成电路学院
+我是一名博士研究生，就读于东南大学集成电路学院，导师是朱自然教授。我长期在 EDA 国创中心开展研究。此前，我在福州大学离散数学与理论计算机科学研究中心师从朱文兴教授，于 2024 年获得硕士学位。我的研究方向是电子设计自动化（EDA）中的集成电路物理设计。我主要运用数学建模与数学优化方法解决物理设计问题，并利用 GPU 加速求解。
+
+教育经历
+2024–至今  集成电路科学与技术  东南大学 · 博士
+2021–2024  计算机科学  福州大学 · 硕士
+
+研究方向
+• Electronic Design Automation
+
+联系方式
+fxhuang@seu.edu.cn
+Google Scholar  https://scholar.google.com/citations?hl=zh-CN&user=YmDA4-cAAAAJ
+GitHub  https://github.com/fxxhuang
+
+新闻
+2026-11  获 ICCAD 2026 最佳论文提名及 ICCAD 2026 CAD Contest Honorable Mention。
+2026-10  入选 2026 年中国科协青年科技人才培育工程博士生专项计划。
+2026-08  获“华为杯”第九届中国研究生创“芯”大赛全国三等奖。
+2026-07  1 篇论文被 ICCAD 2026 接收。
+2026-03  4 篇论文被 DAC 2026 (LBR) 接收。
+2026-02  3 篇论文被 DAC 2026 接收。
+2025-11  获 2025 中国研究生创“芯”大赛·EDA 精英挑战赛全国三等奖。
+2025-09  获 EDA² 侠客岛难题挑战 2025 全国一等奖。
+2025-09  1 篇论文被 ASP-DAC 2026 接收。
+2025-07  获“华为杯”第八届中国研究生创“芯”大赛全国三等奖及华为专项特等奖。
+2025-03  2 篇论文被 ISEDA 2025 接收。
+2024-12  获 2024 中国研究生创“芯”大赛·EDA 精英挑战赛全国三等奖。
+2023-10  获 CCF-DAC 2023 最佳论文提名奖。
+2023-07  1 篇论文被 ICCAD 2023 接收。
+
+论文
+Toward Near-Optimal Floorplanning with Complex Design Constraints for Modern SoCs
+Fuxing Huang, Hao Ai, Qiyuan Chen, Hao Wu, Wenxing Zhu, Xinning Liu, Ziran Zhu
+IEEE/ACM International Conference on Computer-Aided Design (ICCAD), 2026 [Best Paper Nomination]
+
+Rectilinear Soft Module Floorplanning via Differentiable Polygon Shaping Model and Flow-based Legalization
+Fuxing Huang, Qiyuan Chen, Hao Wu, Hao Gu, Wenxing Zhu, Xinning Liu, Ziran Zhu
+ACM/IEEE Design Automation Conference (DAC), 2026
+
+Late Breaking Results: A Fully Differentiable Rectilinear Minimum Spanning Tree Wirelength Model for Global Placement
+Fuxing Huang, Hao Wu, Junhong Li, Qiyuan Chen, Wenxing Zhu, Xinning Liu, Ziran Zhu
+ACM/IEEE Design Automation Conference (DAC), 2026
+
+Handling orientation and aspect ratio of modules in electrostatics-based large scale fixed-outline floorplanning
+Fuxing Huang, Duanxiang Liu, Xingquan Li, Bei Yu, Wenxing Zhu
+IEEE/ACM International Conference on Computer-Aided Design (ICCAD), 2023
+
+荣誉与奖项
+• ICCAD 最佳论文提名 (2026)
+• ICCAD CAD Contest 荣誉提名 (2026)
+• 中国科协青年科技人才培育工程博士生专项计划 (2026)
+• 中国研究生创“芯”大赛全国三等奖 (2026)
+• EDA 精英挑战赛全国三等奖 (2025)
+• EDA² 侠客岛难题挑战全国一等奖 · ¥50,000 (2025)
+• 中国研究生创“芯”大赛全国三等奖 (2025)
+• 中国研究生创“芯”大赛华为专项特等奖 · ¥50,000 (2025)
+• EDA 精英挑战赛全国三等奖 (2024)
+• CCF-DAC 最佳论文提名奖 (2023)

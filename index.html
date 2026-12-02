@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#1b1b3a">
+  <meta name="description" content="学术主页">
+  <title>学术主页</title>
+  <link rel="icon" href="./assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="./assets/fonts/reference.css">
+  <link rel="stylesheet" href="./style.css">
+  <script src="./home-view.js" defer></script>
+  <script src="./desktop.js" defer></script>
+  <noscript><style>#load-status { display: none; }</style></noscript>
+</head>
+<body data-page="home">
+  <p id="load-status" role="status">正在读取资料…</p>
+  <noscript>
+    <main class="plain-profile">
+      <nav aria-label="网站导航" lang="en">
+        <a href="./index.html">Home</a> ·
+        <a href="./publications.html">Publications</a> ·
+        <a href="./blog.html">Blog</a>
+      </nav>
+      <section class="text-edition">
+        <h1>学术主页</h1>
+        <a href="./content/generated/profile.txt">打开文字版主页</a>
+        <iframe src="./content/generated/profile.txt" title="学术主页文字版"></iframe>
+      </section>
+    </main>
+  </noscript>
+  <div id="site"></div>
+  <dialog id="detail-dialog" aria-labelledby="dialog-heading">
+    <div class="dialog-head">
+      <h2 id="dialog-heading"></h2>
+      <button class="close" id="close-dialog" type="button" aria-label="关闭">×</button>
+    </div>
+    <div id="dialog-content"></div>
+  </dialog>
+</body>
+</html>
